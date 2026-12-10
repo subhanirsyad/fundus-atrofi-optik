@@ -43,7 +43,6 @@ def latar_svg(seed=11):
                 cabang(x, y, sudut + arah * rng.uniform(0.35, 0.7), panjang * rng.uniform(0.6, 0.8), tebal * 0.72,
                        belok * 0.5, sisa - 1)
 
-    # arkade temporal melengkung mengitari makula (kiri disc), cabang nasal ke kanan
     for sudut, belok in ((-2.3, -0.035), (2.3, 0.035), (-2.9, -0.01), (2.9, 0.01), (-0.8, 0.0), (0.8, 0.0)):
         cabang(dx, dy, sudut, rng.uniform(170, 230), 5.0, belok, 4)
     svg = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" fill="none" stroke="#f0cbb6" '
