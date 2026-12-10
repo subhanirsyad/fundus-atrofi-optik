@@ -104,7 +104,7 @@ Normal, Atrofi Parsial, atau Atrofi Total. Grad-CAM menunjukkan bagian citra yan
     <div class="kartu"><h3 style="color:var(--k-normal)"><i class="cincin"></i>Normal</h3>
       <p>Optic disc berwarna jingga kemerahan dengan batas yang jelas. Tidak ada daerah pucat.</p></div>
     <div class="kartu"><h3 style="color:var(--k-parsial)"><i class="cincin"></i>Atrofi Parsial</h3>
-      <p>Pucat hanya di sebagian optic disc, paling sering di sisi temporal.</p></div>
+      <p>Pucat hanya di sebagian optic disc.</p></div>
     <div class="kartu"><h3 style="color:var(--k-total)"><i class="cincin"></i>Atrofi Total</h3>
       <p>Seluruh permukaan optic disc pucat sampai keputihan.</p></div>
   </div>
